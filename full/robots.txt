@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sammacford.github.io/velocreator-concepts/full/sitemap.xml
